@@ -1,0 +1,58 @@
+{
+  "name": "Workout Timer",
+  "short_name": "HIIT",
+  "description": "Interval timer for HIIT, Tabata, and custom workouts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><circle cx='96' cy='96' r='92' fill='%234caf50'/><polygon points='76,60 76,132 130,96' fill='%230d1117'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle cx='256' cy='256' r='245' fill='%234caf50'/><polygon points='204,160 204,352 346,256' fill='%230d1117'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["fitness", "productivity"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230d1117' width='540' height='720'/><circle cx='270' cy='200' r='80' fill='%234caf50'/><polygon points='240,170 240,230 290,200' fill='%230d1117'/><text x='270' y='350' font-size='80' fill='%23c4a882' text-anchor='middle' font-family='Georgia'>30</text><text x='270' y='450' font-size='24' fill='%238b949e' text-anchor='middle' font-family='Arial'>Round 1 / 8</text></svg>",
+      "sizes": "540x720",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start HIIT",
+      "short_name": "HIIT",
+      "description": "Start a quick HIIT workout",
+      "url": "/?preset=hiit",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><circle cx='96' cy='96' r='92' fill='%234caf50'/><polygon points='76,60 76,132 130,96' fill='%230d1117'/></svg>",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Start Tabata",
+      "short_name": "Tabata",
+      "description": "Start a quick Tabata workout",
+      "url": "/?preset=tabata",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><circle cx='96' cy='96' r='92' fill='%234caf50'/><polygon points='76,60 76,132 130,96' fill='%230d1117'/></svg>",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
